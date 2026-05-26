@@ -1,0 +1,75 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Pyenv
+.python-version
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+venv*/
+env*/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Type checkers / caches
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Local env vars and secrets
+.env
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Windows / OneDrive
+desktop.ini
+
+# Other
+*.pot
+*.po
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
